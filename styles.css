@@ -172,7 +172,7 @@ ease;
 }
 
 .screen::before{
-  top: -11px;
+  top: -17px;
   height: var(--decor-top-h);
   background-image: url("assets/top-image.png");
 }
